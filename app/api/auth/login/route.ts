@@ -1,8 +1,6 @@
-import { generateToken, hashPassword, verifyPassword } from "@/app/lib/auth";
+import { generateToken, verifyPassword } from "@/app/lib/auth";
 import { prisma } from "@/app/lib/prisma";
-import { Role } from "@/generated/prisma/enums";
 import { NextRequest, NextResponse } from "next/server";
-import { error } from "node:console";
 
 export async function POST(request: NextRequest) {
   try {
